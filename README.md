@@ -10,7 +10,7 @@
 [![Windows](https://img.shields.io/badge/Windows-PowerShell%205.1-0078D4)](#reproduction)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24601305.svg)](https://doi.org/10.5281/zenodo.24601305)
 
-Research code and numerical evidence accompanying the manuscript prepared for *Transportation Research Part A: Policy and Practice*.
+Research code and numerical evidence accompanying the manuscript.
 
 ## Overview
 
